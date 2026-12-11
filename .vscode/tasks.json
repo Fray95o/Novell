@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Subir cambios a GitHub",
+      "type": "shell",
+      "command": "git add . ; git commit -m \"${input:mensaje}\" ; git push",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "mensaje", "type": "promptString", "description": "Mensaje del commit (qué cambiaste)" }
+  ]
+}

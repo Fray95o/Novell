@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" role="img" aria-label="Novell">
+  <rect width="48" height="48" rx="13" fill="#2237FF"/>
+  <path d="M13 36V12h5l12 15V12h5v24h-5L18 21v15z" fill="#fff"/>
+  <circle cx="38.5" cy="10.5" r="4.5" fill="#FFD23F"/>
+  <text x="60" y="35" font-family="Bricolage Grotesque, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-1" fill="#161A33">Novell</text>
+</svg>

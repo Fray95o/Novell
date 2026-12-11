@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Novell: moda, tecnología y hogar con envío gratis desde $50.">
+  <title>Novell | Lo nuevo, a tu puerta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-root="">
+  <main>
+    <section class="hero"><div class="wrap">
+      <div>
+        <h1>Lo nuevo, a tu puerta.</h1>
+        <p>Moda, tecnología y hogar a precios que sí dan gusto.</p>
+        <a class="btn" href="pages/productos.html">Comprar ahora</a>
+        <a class="btn linea" href="pages/productos.html?cat=Tecnología">Ver tecnología</a>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <div class="sello"><span>hasta</span><b>40%</b><span>de descuento</span></div>
+        <span class="c1">🎧</span><span class="c2">👗</span><span class="c3">🛋️</span><span class="c4">⌚</span>
+      </div>
+    </div></section>
+
+    <div class="wrap">
+      <section class="seccion">
+        <h2>Compra por categoría</h2>
+        <div class="cats" id="cats"></div>
+      </section>
+
+      <div class="ventajas">
+        <div><h3>Envío gratis</h3><p>En todas las compras desde $50.</p></div>
+        <div><h3>Pago seguro</h3><p>Tus datos siempre protegidos.</p></div>
+        <div><h3>Devolución fácil</h3><p>30 días para cambiar de opinión.</p></div>
+      </div>
+
+      <section class="seccion">
+        <div class="cabecera-sec"><h2>Ofertas de la semana</h2><a href="pages/productos.html">Ver todo</a></div>
+        <div id="lista-productos" class="grid" data-destacados="true"></div>
+      </section>
+
+      <section class="banda">
+        <div><h2>¿Algo no salió bien?</h2><p>Cuéntanos y te respondemos por correo.</p></div>
+        <a class="btn" href="pages/reportar.html">Reportar un problema</a>
+      </section>
+    </div>
+  </main>
+  <script src="js/productos.js"></script>
+  <script src="js/layout.js"></script>
+  <script>document.getElementById("cats").innerHTML = CATEGORIAS.map(c => `<a class="cat" href="pages/productos.html?cat=${c.nombre}"><i>${c.icono}</i>${c.nombre}</a>`).join("");</script>
+  <script src="js/carrito.js"></script>
+</body>
+</html>

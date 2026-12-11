@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportar un problema | Novell</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-root="../">
+  <main class="pagina"><div class="wrap">
+    <h1>Reportar un problema</h1>
+    <p>Cuéntanos qué pasó y te respondemos por correo.</p>
+    <!-- TEMA 13: pegar la URL de Formspree en js/reportar.js -->
+    <form id="form-reporte" class="formulario">
+      <label>Tu correo <input type="email" name="correo" placeholder="nombre@correo.com" required></label>
+      <label>¿Qué problema tuviste? <textarea name="mensaje" rows="5" required></textarea></label>
+      <button class="btn oscuro" type="submit">Enviar reporte</button>
+      <p id="resultado-reporte" role="status"></p>
+    </form>
+  </div></main>
+  <script src="../js/productos.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/carrito.js"></script>
+  <script src="../js/reportar.js"></script>
+</body>
+</html>

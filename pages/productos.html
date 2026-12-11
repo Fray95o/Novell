@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productos | Novell</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-root="../">
+  <main class="pagina"><div class="wrap">
+    <h1>Productos</h1>
+    <p>Filtra, ordena y encuentra lo que buscas.</p>
+    <div class="filtros">
+      <input id="f-q" placeholder="Buscar por nombre" aria-label="Buscar por nombre">
+      <select id="f-cat" aria-label="Categoría"></select>
+      <select id="f-orden" aria-label="Ordenar">
+        <option value="">Ordenar: relevancia</option><option value="menor">Precio: menor a mayor</option>
+        <option value="mayor">Precio: mayor a menor</option><option value="rating">Mejor valorados</option>
+      </select>
+    </div>
+    <div id="lista-productos" class="grid"></div>
+  </div></main>
+  <script src="../js/productos.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/carrito.js"></script>
+</body>
+</html>
